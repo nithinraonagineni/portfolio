@@ -1,7 +1,7 @@
 function openNav() {
-    document.getElementById("nav").style.width = "120px";
+  document.getElementById("nav").style.width = "120px";
 }
 
 function closeNav() {
-    document.getElementById("nav").style.width = "0";
+  document.getElementById("nav").style.width = "0";
 }
